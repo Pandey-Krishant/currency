@@ -52,8 +52,7 @@ export default function ProductDetailPage() {
       originalPrice: numericOriginalPrice,
       image: product.image,
       link: product.link,
-      quantity: quantity
-    });
+    }, quantity);
   };
 
   const handleBuyNow = () => {
